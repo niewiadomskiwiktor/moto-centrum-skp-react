@@ -1,9 +1,92 @@
+import TopBar from './components/TopBar'
+import Navbar from './components/Navbar'
+import Hero from './components/Hero'
+import Stats from './components/Stats'
+import About from './components/About'
+import Services from './components/Services'
+import Gallery from './components/Gallery'
+import Pricing from './components/Pricing'
+import Faq from './components/Faq'
+import Contact from './components/Contact'
+import Footer from './components/Footer'
+import BackToTop from './components/BackToTop'
+import {
+  topBarData,
+  logoData,
+  navLinks,
+  heroData,
+  statsData,
+  aboutData,
+  contactData,
+  servicesSectionData,
+  servicesData,
+  gallerySlides,
+  pricingData,
+  faqSectionData,
+  faqData,
+  footerData,
+} from './data/skpData'
+
 function App() {
   return (
-    <main>
-      <h1>MOTO CENTRUM – Stacja Kontroli Pojazdów WRA/046/P</h1>
-      <p>Projekt w przygotowaniu.</p>
-    </main>
+    <>
+      <TopBar
+        href={topBarData.href}
+        textBefore={topBarData.textBefore}
+        highlightText={topBarData.highlightText}
+      />
+
+      <Navbar logo={logoData} navLinks={navLinks} />
+
+      <main>
+        <Hero
+          title={heroData.title}
+          subtitle={heroData.subtitle}
+          description={heroData.description}
+          primaryCta={heroData.primaryCta}
+          secondaryCta={heroData.secondaryCta}
+        />
+
+        <Stats stats={statsData} />
+
+        <About about={aboutData} contact={contactData} />
+
+        <Services
+          title={servicesSectionData.title}
+          subtitle={servicesSectionData.subtitle}
+          services={servicesData}
+        />
+
+        <Gallery slides={gallerySlides} />
+
+        <Pricing
+          title={pricingData.title}
+          description={pricingData.description}
+          pdfUrl={pricingData.pdfUrl}
+          buttonLabel={pricingData.buttonLabel}
+        />
+
+        <Faq title={faqSectionData.title} items={faqData} />
+
+        <Contact
+          sectionTitle={contactData.sectionTitle}
+          formTitle={contactData.formTitle}
+          mapEmbedUrl={contactData.mapEmbedUrl}
+          mapTitle={contactData.mapTitle}
+        />
+      </main>
+
+      <Footer
+        brand={footerData.brand}
+        quickLinksTitle={footerData.quickLinksTitle}
+        quickLinks={footerData.quickLinks}
+        workshop={footerData.workshop}
+        contact={footerData.contact}
+        copyright={footerData.copyright}
+      />
+
+      <BackToTop />
+    </>
   )
 }
 
