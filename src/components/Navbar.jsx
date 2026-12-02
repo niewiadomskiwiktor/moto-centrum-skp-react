@@ -1,4 +1,16 @@
-function Navbar({ logo, navLinks }) {
+import { useState } from 'react'
+
+function Navbar({ logo, navLinks, isDark, onToggleTheme }) {
+  const [isMenuOpen, setIsMenuOpen] = useState(false)
+
+  const handleToggleMenu = () => {
+    setIsMenuOpen((prev) => !prev)
+  }
+
+  const handleCloseMenu = () => {
+    setIsMenuOpen(false)
+  }
+
   return (
     <header className="navbar" id="navbar">
       <div className="container nav-container">
@@ -15,10 +27,15 @@ function Navbar({ logo, navLinks }) {
         </div>
 
         <nav>
-          <ul className="nav-menu" id="nav-menu">
+          <ul
+            className={`nav-menu${isMenuOpen ? ' active' : ''}`}
+            id="nav-menu"
+          >
             {navLinks.map((link) => (
               <li key={link.href}>
-                <a href={link.href}>{link.label}</a>
+                <a href={link.href} onClick={handleCloseMenu}>
+                  {link.label}
+                </a>
               </li>
             ))}
           </ul>
@@ -30,17 +47,19 @@ function Navbar({ logo, navLinks }) {
             id="theme-toggle"
             className="theme-btn"
             aria-label="Zmień motyw strony"
+            onClick={onToggleTheme}
           >
-            <i className="fa-solid fa-moon"></i>
+            <i className={`fa-solid ${isDark ? 'fa-sun' : 'fa-moon'}`}></i>
           </button>
           <button
             type="button"
             id="mobile-toggle"
             className="mobile-toggle"
             aria-label="Otwórz menu nawigacyjne"
-            aria-expanded="false"
+            aria-expanded={isMenuOpen}
+            onClick={handleToggleMenu}
           >
-            <i className="fa-solid fa-bars"></i>
+            <i className={`fa-solid ${isMenuOpen ? 'fa-xmark' : 'fa-bars'}`}></i>
           </button>
         </div>
       </div>
