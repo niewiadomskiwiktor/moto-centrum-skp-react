@@ -117,7 +117,7 @@ function Contact({ sectionTitle, formTitle, mapEmbedUrl, mapTitle }) {
   }
 
   return (
-    <section className="section-padding" id="kontakt">
+    <section className="section-padding bg-alt" id="kontakt">
       <div className="container">
         <h2 className="section-title">{sectionTitle}</h2>
         <div className="contact-grid">

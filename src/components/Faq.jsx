@@ -9,7 +9,7 @@ function Faq({ title, items }) {
   }
 
   return (
-    <section className="section-padding bg-alt" id="faq">
+    <section className="section-padding" id="faq">
       <div className="container">
         <h2 className="section-title">{title}</h2>
         <div className="faq-accordion">

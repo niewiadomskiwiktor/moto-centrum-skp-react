@@ -7,6 +7,7 @@ import About from './components/About'
 import Services from './components/Services'
 import Gallery from './components/Gallery'
 import Pricing from './components/Pricing'
+import Checklist from './components/Checklist'
 import Faq from './components/Faq'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
@@ -23,6 +24,8 @@ import {
   servicesData,
   gallerySlides,
   pricingData,
+  checklistSectionData,
+  checklistItems,
   faqSectionData,
   faqData,
   footerData,
@@ -83,6 +86,11 @@ function App() {
           description={pricingData.description}
           pdfUrl={pricingData.pdfUrl}
           buttonLabel={pricingData.buttonLabel}
+        />
+
+        <Checklist
+          sectionData={checklistSectionData}
+          items={checklistItems}
         />
 
         <Faq title={faqSectionData.title} items={faqData} />

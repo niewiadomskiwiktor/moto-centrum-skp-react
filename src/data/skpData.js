@@ -19,6 +19,7 @@ export const navLinks = [
   { href: '#o-nas', label: 'O nas' },
   { href: '#uslugi', label: 'Zakres badań' },
   { href: '#cennik', label: 'Cennik' },
+  { href: '#checklista', label: 'Checklista' },
   { href: '#faq', label: 'FAQ' },
   { href: '#kontakt', label: 'Kontakt' },
 ]
@@ -183,6 +184,71 @@ export const pricingData = {
   buttonLabel: 'Pobierz urzędowy cennik (PDF)',
 }
 
+export const checklistSectionData = {
+  title: 'Checklista przed przeglądem',
+  subtitle:
+    'Sprawdź, czy masz wszystko gotowe przed przyjazdem na naszą stację diagnostyczną.',
+}
+
+export const checklistItems = [
+  {
+    id: 'dowod-rejestracyjny',
+    title: 'Dowód rejestracyjny pojazdu',
+    description:
+      'Zabierz ze sobą aktualny dowód rejestracyjny lub pozwolenie czasowe z czytelnym numerem VIN.',
+    category: 'Dokumenty',
+    onlyLpg: false,
+  },
+  {
+    id: 'decyzja-tdt-lpg',
+    title: 'Aktualna decyzja TDT / świadectwo legalizacji zbiornika LPG',
+    description:
+      'Wymagany dokument potwierdzający ważność i dopuszczenie zbiornika gazowego do eksploatacji.',
+    category: 'Dokumenty LPG',
+    onlyLpg: true,
+  },
+  {
+    id: 'oswietlenie-zewnetrzne',
+    title: 'Sprawne oświetlenie zewnętrzne',
+    description:
+      'Światła mijania, drogowe, stopu, kierunkowskazy i podświetlenie tablicy rejestracyjnej.',
+    category: 'Bezpieczeństwo',
+    onlyLpg: false,
+  },
+  {
+    id: 'stan-opon',
+    title: 'Stan opon i głębokość bieżnika',
+    description:
+      'Min. 1,6 mm głębokości bieżnika oraz brak pęknięć, wybrzuszeń i uszkodzeń bocznych.',
+    category: 'Bezpieczeństwo',
+    onlyLpg: false,
+  },
+  {
+    id: 'obowiazkowe-wyposazenie',
+    title: 'Obowiązkowe wyposażenie',
+    description:
+      'Sprawna gaśnica samochodowa oraz homologowany trójkąt ostrzegawczy.',
+    category: 'Wyposażenie',
+    onlyLpg: false,
+  },
+  {
+    id: 'szyby-wycieraczki',
+    title: 'Szyby, wycieraczki i spryskiwacze',
+    description:
+      'Brak pęknięć w polu widzenia kierowcy oraz sprawne pióra wycieraczek i spryskiwacze.',
+    category: 'Widoczność',
+    onlyLpg: false,
+  },
+  {
+    id: 'tablice-i-wycieki',
+    title: 'Czytelne tablice rejestracyjne i brak widocznych wycieków płynów',
+    description:
+      'Czyste, nieuszkodzone tablice rejestracyjne oraz brak wycieków oleju i płynów eksploatacyjnych.',
+    category: 'Stan ogólny',
+    onlyLpg: false,
+  },
+]
+
 export const faqSectionData = {
   title: 'Często Zadawane Pytania (FAQ)',
 }
@@ -225,6 +291,7 @@ export const footerData = {
     { href: '#o-nas', label: 'O nas' },
     { href: '#uslugi', label: 'Zakres badań' },
     { href: '#cennik', label: 'Cennik urzędowy' },
+    { href: '#checklista', label: 'Checklista' },
     { href: '#faq', label: 'Najczęstsze pytania' },
     { href: '#kontakt', label: 'Kontakt' },
   ],
