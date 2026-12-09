@@ -1,16 +1,36 @@
-# React + Vite
+# Podstawowa Stacja Kontroli Pojazdów MOTO CENTRUM Milejowice (`WRA/046/P`)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Migracja statycznej strony internetowej Podstawowej Stacji Kontroli Pojazdów **MOTO CENTRUM Milejowice (`WRA/046/P`)** do aplikacji **React** (JSX, komponenty, `props`, `useState`) z automatycznym budowaniem i wdrażaniem na **GitHub Pages** przez **GitHub Actions**.
 
-Currently, two official plugins are available:
+## Linki
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Repozytorium:** https://github.com/niewiadomskiwiktor/moto-centrum-skp-react
+- **Wersja live (GitHub Pages):** https://niewiadomskiwiktor.github.io/moto-centrum-skp-react/
 
-## React Compiler
+## Funkcjonalności
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Podział aplikacji na komponenty React z przekazywaniem danych przez `props` i wydzieloną warstwą danych.
+- **Interaktywna checklista przed przeglądem technicznym** — nowa funkcja w oparciu o `useState`, z przełącznikiem LPG/CNG, paskiem postępu i przyciskiem resetu.
+- **Zmigrowane funkcje:** przełącznik motywu jasny/ciemny (`localStorage`), menu mobilne (hamburger), akordeon FAQ, karuzela zdjęć z autoplayem, walidacja formularza kontaktowego i przycisk powrotu na górę.
+- Pełna responsywność (RWD: desktop `1366px` i mobile `375–390px`).
 
-## Expanding the ESLint configuration
+## Technologie
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React, JSX, JavaScript (ES6+)
+- HTML5, CSS3
+- Node.js, npm, Vite
+- Git, GitHub, GitHub Actions, GitHub Pages
+
+## Uruchomienie lokalne
+
+```bash
+git clone https://github.com/niewiadomskiwiktor/moto-centrum-skp-react.git
+cd moto-centrum-skp-react
+npm install
+npm run dev    # serwer deweloperski
+npm run build  # budowanie wersji produkcyjnej
+```
+
+## Autor
+
+Wiktor Niewiadomski
